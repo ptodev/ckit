@@ -8,7 +8,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/grafana/ckit/internal/lamport"
+	"github.com/ptodev/ckit/internal/lamport"
 )
 
 // Unbounded indicates the Queue does not have a limit.

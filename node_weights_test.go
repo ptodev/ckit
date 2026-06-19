@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/grafana/ckit/internal/messages"
-	"github.com/grafana/ckit/internal/testlogger"
-	"github.com/grafana/ckit/peer"
+	"github.com/ptodev/ckit/internal/messages"
+	"github.com/ptodev/ckit/internal/testlogger"
+	"github.com/ptodev/ckit/peer"
 	"github.com/stretchr/testify/require"
 )
 

@@ -3,8 +3,8 @@ package messages
 import (
 	"fmt"
 
-	"github.com/grafana/ckit/internal/lamport"
-	"github.com/grafana/ckit/peer"
+	"github.com/ptodev/ckit/internal/lamport"
+	"github.com/ptodev/ckit/peer"
 )
 
 // State represents a State change broadcast from a node.

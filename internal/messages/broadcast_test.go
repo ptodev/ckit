@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/grafana/ckit/internal/lamport"
-	"github.com/grafana/ckit/internal/messages"
-	"github.com/grafana/ckit/peer"
+	"github.com/ptodev/ckit/internal/lamport"
+	"github.com/ptodev/ckit/internal/messages"
+	"github.com/ptodev/ckit/peer"
 	"github.com/hashicorp/memberlist"
 	"github.com/stretchr/testify/require"
 )

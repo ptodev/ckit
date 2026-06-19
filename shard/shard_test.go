@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/grafana/ckit/peer"
-	"github.com/grafana/ckit/shard"
+	"github.com/ptodev/ckit/peer"
+	"github.com/ptodev/ckit/shard"
 	"github.com/stretchr/testify/require"
 )
 

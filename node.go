@@ -18,12 +18,12 @@ import (
 	"github.com/hashicorp/memberlist"
 	"github.com/prometheus/client_golang/prometheus"
 
-	"github.com/grafana/ckit/internal/gossiphttp"
-	"github.com/grafana/ckit/internal/lamport"
-	"github.com/grafana/ckit/internal/messages"
-	"github.com/grafana/ckit/internal/queue"
-	"github.com/grafana/ckit/peer"
-	"github.com/grafana/ckit/shard"
+	"github.com/ptodev/ckit/internal/gossiphttp"
+	"github.com/ptodev/ckit/internal/lamport"
+	"github.com/ptodev/ckit/internal/messages"
+	"github.com/ptodev/ckit/internal/queue"
+	"github.com/ptodev/ckit/peer"
+	"github.com/ptodev/ckit/shard"
 )
 
 var (

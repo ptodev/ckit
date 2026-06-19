@@ -7,8 +7,8 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/grafana/ckit/internal/chash"
-	"github.com/grafana/ckit/peer"
+	"github.com/ptodev/ckit/internal/chash"
+	"github.com/ptodev/ckit/peer"
 )
 
 // Op is used to signify how a hash is intended to be used.

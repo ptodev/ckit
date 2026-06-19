@@ -3,7 +3,7 @@ package messages
 import (
 	"fmt"
 
-	"github.com/grafana/ckit/internal/lamport"
+	"github.com/ptodev/ckit/internal/lamport"
 )
 
 // Weights represents the per-target series weights advertised by a node, used

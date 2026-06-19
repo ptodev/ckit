@@ -1,7 +1,7 @@
 package gossiphttp
 
 import (
-	"github.com/grafana/ckit/internal/metricsutil"
+	"github.com/ptodev/ckit/internal/metricsutil"
 	"github.com/prometheus/client_golang/prometheus"
 )
 

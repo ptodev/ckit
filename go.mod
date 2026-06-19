@@ -1,4 +1,4 @@
-module github.com/grafana/ckit
+module github.com/ptodev/ckit
 
 go 1.24.0
 

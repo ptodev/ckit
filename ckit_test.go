@@ -11,9 +11,9 @@ import (
 
 	"github.com/go-kit/log"
 	"github.com/go-kit/log/level"
-	"github.com/grafana/ckit"
-	"github.com/grafana/ckit/peer"
-	"github.com/grafana/ckit/shard"
+	"github.com/ptodev/ckit"
+	"github.com/ptodev/ckit/peer"
+	"github.com/ptodev/ckit/shard"
 	"golang.org/x/net/http2"
 )
 
